@@ -206,7 +206,7 @@
     if (form) {
       form.addEventListener('submit', function (e) {
         e.preventDefault();
-        alert('Thanks! We’ll reach out within 24h.');
+        alert('Demo form: your message was not sent. Please use the phone number or email on this page to make contact.');
         e.target.reset();
       });
     }

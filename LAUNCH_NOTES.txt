@@ -1,7 +1,7 @@
-* Launch polish applied *
-- Image optimization (JPEG quality ~82, PNG optimized)
-- SEO & social meta tags (OG/Twitter) added to <head>
-- Accessible skip link + visible focus outlines
-- Respects prefers-reduced-motion
-- robots.txt + sitemap.xml (replace example URL)
-- Minified CSS/JS (backups saved as style.src.css, script.src.js)
+Launch notes (corrected during the December 2026 audit)
+- Concept demo deployed with GitHub Pages at https://kyla-zeit.github.io/moxy-floors/
+- SEO and social meta tags (description, Open Graph, and Twitter card) are in index.html.
+- Accessible skip link, visible focus outlines, and prefers-reduced-motion support are included.
+- robots.txt and sitemap.xml point at the live GitHub Pages URL.
+- CSS and JavaScript are not minified, and there are no style.src.css or script.src.js backup files.
+- The quote form is a front-end demonstration and does not send messages.
