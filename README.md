@@ -1,36 +1,50 @@
-# Moxy Floors
+# Moxy Floors — Website Concept
 
-A modern flooring website concept built with **HTML, CSS, and JavaScript**.  
-Designed to showcase sleek UI, responsive layouts, and interactive features.
+A flooring company website concept built with **HTML, CSS, and JavaScript**.
 
-👉 **[View Live Site](https://kyla-zeit.github.io/moxy-floors/)**
+> **Portfolio concept:** This is a front-end concept demo. The quote form does not send messages, and the testimonials and partner logos are sample content.
 
----
+**[View the live demo](https://kyla-zeit.github.io/moxy-floors/)**
 
-## 🚀 Features
-- Responsive design for all screen sizes  
-- Smooth animations and transitions  
-- Organized code structure (HTML, CSS, JS separated)  
-- Ready-to-deploy with GitHub Pages  
+## What is included
 
----
+- A single-page site with about, services, portfolio, process, sample testimonials, frequently asked questions, sample partner logos, and contact sections
+- Responsive layout for desktop, tablet, and mobile
+- A portfolio lightbox, a testimonial carousel, smooth scrolling, and reduced-motion support
+- Description, Open Graph, and Twitter card meta tags, plus `robots.txt` and `sitemap.xml` pointing at the live demo
 
-## 📂 Project Structure
+## Project structure
+
+```text
 moxy-floors/
-│── assets/ # Images, icons, media files
-│── index.html # Main page
-│── style.css # Stylesheet
-│── script.js # JavaScript functionality
+├── assets/
+│   ├── hero-bg.jpg
+│   ├── logo.png
+│   └── portfolio/     # portfolio1.jpg to portfolio4.jpg
+├── index.html         # the single page
+├── style.css          # stylesheet (not minified)
+├── script.js          # lightbox, carousel, and form behaviour
+├── robots.txt
+├── sitemap.xml
+└── LAUNCH_NOTES.txt
+```
 
----
+## Run locally
 
-## 🛠️ Tech Stack
-- **HTML5** – Structure  
-- **CSS3** – Styling and layout  
-- **JavaScript (ES6)** – Interactivity  
+No build step or dependencies are required. Serve the folder with any static file server, for example:
 
----
+```bash
+python3 -m http.server 8000
+```
 
-## 🌐 Deployment
-Deployed using **GitHub Pages**.  
-Access it here → [https://kyla-zeit.github.io/moxy-floors/](https://kyla-zeit.github.io/moxy-floors/)
+Then open `http://localhost:8000/`.
+
+## Deployment
+
+The live demo is deployed with GitHub Pages from the `main` branch:
+
+https://kyla-zeit.github.io/moxy-floors/
+
+## Licence
+
+No licence is granted for reuse of this code or content. The business name, logo, and photographs belong to their respective owners.
